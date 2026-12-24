@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 4320" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 4510" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
 <defs><marker id="mF4F6F8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F4F6F8"/></marker><marker id="m8CC63F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8CC63F"/></marker><marker id="m77818C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#77818C"/></marker><marker id="mFF9A5A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF9A5A"/></marker><marker id="mB4BCC6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B4BCC6"/></marker></defs>
-<rect width="1400" height="4320" fill="#15181C"/>
+<rect width="1400" height="4510" fill="#15181C"/>
 <text x="50" y="85" font-size="56" fill="#F4F6F8" font-weight="800" text-anchor="start">흐름: 누가 무엇을 주고받나</text>
 <rect x="50" y="118" width="46" height="34" rx="8" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="112" y="148" font-size="32" fill="#F4F6F8" font-weight="700" text-anchor="start">정함</text>
@@ -31,7 +31,7 @@
 <polyline points="1177,806 233,806" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="40.0" y="850" width="370" height="90" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="908.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">목적지를 고른다</text>
-<text x="485" y="988" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">대여소 목록 요청</text>
+<text x="485" y="988" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">II·III 대여소 목록 요청</text>
 <text x="485" y="1028" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소 형식은?</text>
 <polyline points="233,1050 737,1050" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="540" y="1085" width="410" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
@@ -53,10 +53,9 @@
 <text x="485" y="1748" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 데이터 형식은?</text>
 <polyline points="737,1770 233,1770" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="40.0" y="1810" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="225" y="1867.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">경로를 계산한다</text>
+<text x="225" y="1867.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">I 경로를 계산한다</text>
 <text x="225" y="1913.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">도보만 / 타슈 이용</text>
-<text x="440" y="1868" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">출발지·목적지는</text>
-<text x="440" y="1910" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">서버로 안 보냄</text>
+<text x="440" y="1890" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">계산은 폰에서만</text>
 <rect x="40.0" y="1980" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="2037.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">둘 중 하나를 고른다</text>
 <text x="225" y="2083.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">빠른 쪽이 먼저 선택됨</text>
@@ -68,7 +67,7 @@
 <rect x="885" y="2280" width="330" height="96" rx="22" fill="#20262C" stroke="#F4F6F8" stroke-width="4"/>
 <g transform="translate(945,2328) scale(0.85)" fill="none" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-26" cy="14" r="17"/><circle cx="26" cy="14" r="17"/><path d="M-26 14L-10 -14H16L26 14M-10 -14L2 14H-26M2 14L16 -14L12 -26H24M-18 -22H-4"/></g>
 <text x="1082" y="2342" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="middle">타슈 앱</text>
-<path d="M225 2376V4070" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
+<path d="M225 2376V3830" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
 <path d="M1050 2376V3480" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
 <rect x="40.0" y="2415" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="2472.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">대여소까지 안내</text>
@@ -88,7 +87,7 @@
 <text x="225" y="3098.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">GPS 위치 사용</text>
 <rect x="440" y="2980" width="400" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(500,3055) scale(0.85)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-26 -10H24L12 -22M26 10H-24L-12 22"/></g>
-<text x="550" y="3036" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="start">중간 반납</text>
+<text x="550" y="3036" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="start">IV 중간 반납</text>
 <text x="550" y="3078" font-size="32" fill="#F4F6F8" font-weight="700" text-anchor="start">→ 다시 대여</text>
 <text x="550" y="3114" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="start">1시간 넘을 때</text>
 <polyline points="412,3055 438,3055" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round"/>
@@ -108,14 +107,19 @@
 <text x="225" y="3723.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">GPS 위치 사용</text>
 <rect x="40.0" y="3795" width="370" height="90" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="3853.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">도착, 안내 종료</text>
-<polyline points="412,3840 560,3840" fill="none" stroke="#FF9A5A" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#mFF9A5A)"/>
-<rect x="570" y="3765" width="640" height="150" rx="22" fill="#20262C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="890" y="3822" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">출발지 · 도착지 · 시간 기록</text>
-<text x="890" y="3878" font-size="34" fill="#FF9A5A" font-weight="700" text-anchor="middle">폰에 저장? 서버로 전송?</text>
+<polyline points="412,3840 560,3840" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<rect x="570" y="3755" width="640" height="205" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="890" y="3810" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">V 서버로 보내는 기록</text>
+<text x="890" y="3860" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">출발지 · 도착지 · 시간 (누구인지는 안 보냄)</text>
+<text x="890" y="3920" font-size="34" fill="#FF9A5A" font-weight="700" text-anchor="middle">언제 보낼까? 어떤 시간일까?</text>
+<polyline points="480,3840 480,4055 560,4055" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<rect x="570" y="3990" width="640" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="890" y="4045" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">V 폰에 저장하는 기록</text>
+<text x="890" y="4092" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">이용한 경로 → 나중에 VIII 익숙한 길에 사용</text>
 <text x="440" y="3680" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">도보를 골랐으면 처음부터 이 단계만</text>
-<rect x="50" y="3980" width="1300" height="290" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="90" y="4042" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">실패했을 때 (아직 안 정함)</text>
-<text x="90" y="4105" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 서버나 타슈 API가 응답하지 않으면?</text>
-<text x="90" y="4160" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 도착했는데 자전거가 0대면?</text>
-<text x="90" y="4215" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 경로를 벗어나면?</text>
+<rect x="50" y="4170" width="1300" height="290" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
+<text x="90" y="4232" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">실패했을 때 (아직 안 정함)</text>
+<text x="90" y="4295" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 서버나 타슈 API가 응답하지 않으면?</text>
+<text x="90" y="4350" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 도착했는데 자전거가 0대면?</text>
+<text x="90" y="4405" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 경로를 벗어나면?</text>
 </svg>
