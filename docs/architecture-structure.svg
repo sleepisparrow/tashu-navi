@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1980" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
 <defs><marker id="mF4F6F8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F4F6F8"/></marker><marker id="m8CC63F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8CC63F"/></marker><marker id="m77818C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#77818C"/></marker><marker id="mFF9A5A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF9A5A"/></marker><marker id="mB4BCC6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B4BCC6"/></marker></defs>
 <rect width="1200" height="1980" fill="#15181C"/>
-<text x="60" y="90" font-size="56" fill="#F4F6F8" font-weight="800" text-anchor="start">구조: 서버는 모으고, 폰은 계산한다</text>
+<text x="60" y="90" font-size="56" fill="#F4F6F8" font-weight="800" text-anchor="start">구조: 서버는 가져오고, 폰은 계산한다</text>
 <rect x="60" y="125" width="46" height="34" rx="8" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="122" y="155" font-size="32" fill="#F4F6F8" font-weight="700" text-anchor="start">MVP</text>
 <rect x="250" y="125" width="46" height="34" rx="8" fill="#20262C" stroke="#77818C" stroke-width="5" stroke-dasharray="14 11"/>
@@ -10,37 +10,40 @@
 <text x="532" y="155" font-size="32" fill="#FF9A5A" font-weight="700" text-anchor="start">아직 안 정함</text>
 <rect x="60" y="205" width="300" height="110" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(118,260) scale(0.95)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-26" cy="14" r="17"/><circle cx="26" cy="14" r="17"/><path d="M-26 14L-10 -14H16L26 14M-10 -14L2 14H-26M2 14L16 -14L12 -26H24M-18 -22H-4"/></g>
-<text x="252" y="273" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">타슈 API</text>
+<text x="255" y="273" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">타슈 API</text>
 <rect x="435" y="205" width="300" height="110" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(493,260) scale(0.95)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-32 -20L-11 -28L11 -20L32 -28V20L11 28L-11 20L-32 28ZM-11 -28V20M11 -20V28"/></g>
-<text x="627" y="273" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">OSM 지도</text>
+<text x="630" y="273" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">OSM 지도</text>
 <rect x="840" y="205" width="300" height="110" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(898,260) scale(0.95)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-5" cy="-5" r="20"/><path d="M10 10L28 28"/></g>
-<text x="1032" y="273" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">카카오 검색</text>
+<text x="1035" y="273" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">카카오맵 API</text>
 <rect x="60" y="420" width="980" height="610" rx="22" fill="#1A1F24" stroke="#B4BCC6" stroke-width="3"/>
 <g transform="translate(120,482) scale(1)" fill="none" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="-30" y="-28" width="60" height="25" rx="5"/><rect x="-30" y="4" width="60" height="25" rx="5"/><path d="M-19 -15H-13M-19 17H-13M0 -15H18M0 17H18"/></g>
 <text x="172" y="496" font-size="48" fill="#F4F6F8" font-weight="800" text-anchor="start">서버</text>
 <rect x="100" y="550" width="440" height="190" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<g transform="translate(160,612) scale(1)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-26" cy="14" r="17"/><circle cx="26" cy="14" r="17"/><path d="M-26 14L-10 -14H16L26 14M-10 -14L2 14H-26M2 14L16 -14L12 -26H24M-18 -22H-4"/></g>
-<text x="215" y="612" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="start">II·III 자전거</text>
-<text x="215" y="655" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="start">정보 수집</text>
-<text x="320" y="712" font-size="34" fill="#8CC63F" font-weight="700" text-anchor="middle">1분마다</text>
+<g transform="translate(160,615) scale(1)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-26" cy="14" r="17"/><circle cx="26" cy="14" r="17"/><path d="M-26 14L-10 -14H16L26 14M-10 -14L2 14H-26M2 14L16 -14L12 -26H24M-18 -22H-4"/></g>
+<text x="220" y="628" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="start">대여소 조회</text>
+<text x="320" y="694" font-size="34" fill="#B4BCC6" font-weight="500" text-anchor="middle">폰이 요청하면 시작</text>
+<text x="352" y="506" font-size="30" fill="#8CC63F" font-weight="700" text-anchor="start">1분 지났을 때만</text>
 <rect x="620" y="550" width="380" height="190" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(680,625) scale(1)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-20" rx="26" ry="9"/><path d="M-26 -20V20C-26 33 26 33 26 20V-20M-26 0C-26 13 26 13 26 0"/></g>
-<text x="735" y="622" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="start">대여소 기록</text>
-<text x="735" y="668" font-size="34" fill="#8CC63F" font-weight="700" text-anchor="start">계속 쌓기</text>
+<text x="735" y="622" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="start">마지막 결과</text>
+<text x="735" y="668" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="start">1분 안이면</text>
+<text x="735" y="708" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="start">다시 사용</text>
 <rect x="100" y="810" width="290" height="180" rx="22" fill="#20262C" stroke="#77818C" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="245" y="870" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 지도 갱신</text>
-<text x="245" y="918" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">VII 급경사</text>
+<text x="245" y="870" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">지도 갱신</text>
+<text x="245" y="918" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">급경사 추출</text>
 <text x="245" y="966" font-size="30" fill="#B4BCC6" font-weight="700" text-anchor="middle">매일 03:00</text>
 <rect x="620" y="810" width="380" height="180" rx="22" fill="#20262C" stroke="#77818C" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="810" y="880" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">IX 곧 빌 대여소</text>
-<text x="810" y="930" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">예측</text>
+<text x="810" y="872" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">곧 빌 대여소 예측</text>
+<text x="810" y="926" font-size="32" fill="#FF9A5A" font-weight="700" text-anchor="middle">과거 데이터는</text>
+<text x="810" y="966" font-size="32" fill="#FF9A5A" font-weight="700" text-anchor="middle">어디서 얻을까?</text>
 <polyline points="330,315 330,540" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
-<polyline points="540,645 610,645" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
-<polyline points="810,740 810,800" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
-<polyline points="565,315 565,775 245,775 245,800" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
+<polyline points="540,625 610,625" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<polyline points="620,675 550,675" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<polyline points="581,315 581,775 245,775 245,800" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
 <polyline points="500,740 500,1260" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<polyline points="440,1270 440,750" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <text x="525" y="1100" font-size="38" fill="#8CC63F" font-weight="700" text-anchor="start">대여소 목록 + 수집 시각</text>
 <text x="525" y="1155" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">출발지·목적지는 서버로 안 보냄</text>
 <polyline points="245,990 245,1480" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
@@ -51,7 +54,7 @@
 <polyline points="1090,315 1090,1260" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="300" y="1270" width="400" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(365,1345) scale(1)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-24" cy="22" r="8"/><circle cx="24" cy="-22" r="8"/><path d="M-16 22H8C26 22 26 0 8 0H-8C-26 0 -26 -22 -8 -22H16"/></g>
-<text x="425" y="1332" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="start">I 경로 계산</text>
+<text x="425" y="1332" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="start">경로 계산</text>
 <text x="425" y="1382" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="start">도보·타슈·도보</text>
 <rect x="780" y="1270" width="330" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="945" y="1332" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="middle">장소 검색</text>
@@ -64,12 +67,12 @@
 <text x="290" y="1614" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="start">앱에 내장</text>
 <polyline points="370,1490 370,1430" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="490" y="1490" width="290" height="140" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="635" y="1550" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">IV 중간 반납</text>
+<text x="635" y="1550" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">중간 반납</text>
 <text x="635" y="1598" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">1시간 넘을 때</text>
 <polyline points="600,1420 600,1480" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="820" y="1490" width="290" height="140" rx="22" fill="#20262C" stroke="#77818C" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="965" y="1550" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">VIII 익숙한 길</text>
-<text x="965" y="1598" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">X 산책</text>
+<text x="965" y="1550" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">익숙한 길</text>
+<text x="965" y="1598" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">산책</text>
 <polyline points="850,1490 850,1455 670,1455 670,1430" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
 <rect x="200" y="1710" width="580" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(265,1785) scale(1)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-32" width="36" height="64" rx="7"/><path d="M-5 23H5"/></g>
@@ -77,6 +80,7 @@
 <text x="510" y="1825" font-size="34" fill="#B4BCC6" font-weight="500" text-anchor="middle">지도 · 비교 · 안내</text>
 <polyline points="635,1630 635,1700" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="820" y="1710" width="290" height="150" rx="22" fill="#20262C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="965" y="1770" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">V 이용 데이터</text>
-<text x="965" y="1822" font-size="34" fill="#FF9A5A" font-weight="700" text-anchor="middle">뭘 모을까?</text>
+<text x="965" y="1762" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">이용 기록</text>
+<text x="965" y="1802" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">출발지·도착지·시간</text>
+<text x="965" y="1843" font-size="30" fill="#FF9A5A" font-weight="700" text-anchor="middle">어디에 저장할까?</text>
 </svg>
