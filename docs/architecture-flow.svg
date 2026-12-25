@@ -41,11 +41,11 @@
 <text x="975" y="1182" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="start">API 호출 안 함</text>
 <text x="767" y="1270" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="start">없으면</text>
 <text x="965" y="1313" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">대여소 현황 요청</text>
-<text x="965" y="1353" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">HTTPS GET</text>
+<text x="965" y="1353" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소, 인증은?</text>
 <polyline points="753,1375 1177,1375" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <text x="1207" y="1330" font-size="34" fill="#8CC63F" font-weight="700" text-anchor="start">타슈 API</text>
 <text x="965" y="1443" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">이름 · 위치 · 대수</text>
-<text x="965" y="1483" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">JSON</text>
+<text x="965" y="1483" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">JSON · 필드 이름은?</text>
 <polyline points="1177,1505 753,1505" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="570.0" y="1540" width="350" height="90" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="745" y="1598.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">결과와 시각 저장</text>
