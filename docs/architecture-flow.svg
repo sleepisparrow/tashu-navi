@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 4290" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 4510" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
 <defs><marker id="mF4F6F8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F4F6F8"/></marker><marker id="m8CC63F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8CC63F"/></marker><marker id="m77818C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#77818C"/></marker><marker id="mFF9A5A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF9A5A"/></marker><marker id="mB4BCC6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B4BCC6"/></marker></defs>
-<rect width="1400" height="4290" fill="#15181C"/>
+<rect width="1400" height="4510" fill="#15181C"/>
 <text x="50" y="85" font-size="56" fill="#F4F6F8" font-weight="800" text-anchor="start">흐름: 누가 무엇을 주고받나</text>
 <rect x="50" y="118" width="46" height="34" rx="8" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="112" y="148" font-size="32" fill="#F4F6F8" font-weight="700" text-anchor="start">정함</text>
@@ -85,11 +85,11 @@
 <rect x="40.0" y="2995" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="3052.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">타슈로 이동</text>
 <text x="225" y="3098.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">GPS 위치 사용</text>
-<rect x="440" y="2980" width="400" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<rect x="440" y="2980" width="480" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <g transform="translate(500,3055) scale(0.85)" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-26 -10H24L12 -22M26 10H-24L-12 22"/></g>
 <text x="550" y="3036" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="start">IV 중간 반납</text>
 <text x="550" y="3078" font-size="32" fill="#F4F6F8" font-weight="700" text-anchor="start">→ 다시 대여</text>
-<text x="550" y="3114" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="start">1시간 넘을 때</text>
+<text x="550" y="3114" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="start">대여소를 지나기 전에 판단</text>
 <polyline points="412,3055 438,3055" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round"/>
 <rect x="40.0" y="3170" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="3227.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">반납 대여소 도착</text>
@@ -108,9 +108,14 @@
 <rect x="40.0" y="3795" width="370" height="90" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="3853.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">도착, 안내 종료</text>
 <text x="440" y="3680" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">도보를 골랐으면 처음부터 이 단계만</text>
-<rect x="50" y="3950" width="1300" height="290" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="90" y="4012" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">실패했을 때 (아직 안 정함)</text>
-<text x="90" y="4075" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 서버나 타슈 API가 응답하지 않으면?</text>
-<text x="90" y="4130" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 도착했는데 자전거가 0대면?</text>
-<text x="90" y="4185" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 경로를 벗어나면?</text>
+<rect x="50" y="3950" width="1300" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="90" y="4012" font-size="40" fill="#8CC63F" font-weight="800" text-anchor="start">서버가 꺼졌을 때</text>
+<text x="90" y="4068" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">폰이 타슈 API를 직접 호출</text>
+<text x="545" y="4068" font-size="34" fill="#FF9A5A" font-weight="700" text-anchor="start">· API 키는 어떻게 둘까?</text>
+<rect x="50" y="4130" width="1300" height="350" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
+<text x="90" y="4192" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">실패했을 때 (아직 안 정함)</text>
+<text x="90" y="4255" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 타슈 API도 응답하지 않으면?</text>
+<text x="90" y="4310" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 도착했는데 자전거가 0대면?</text>
+<text x="90" y="4365" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 경로를 벗어나면?</text>
+<text x="90" y="4420" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 무료 시간 안에 갈 수 있는 반납 대여소가 없으면?</text>
 </svg>
