@@ -42,9 +42,9 @@
 <polyline points="620,675 550,675" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <polyline points="581,315 581,775 245,775 245,800" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
 <rect x="620" y="1020" width="380" height="190" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="810" y="1082" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 대여소 조사·합치기</text>
+<text x="810" y="1082" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 대여소 레이어</text>
 <text x="810" y="1132" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="middle">매일 03:00</text>
-<text x="810" y="1178" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 대여소 점만 고침</text>
+<text x="810" y="1178" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀌면 새로 만듦</text>
 <g transform="translate(0,210)">
 <polyline points="500,530 500,1260" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <polyline points="440,1270 440,540" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
@@ -52,8 +52,8 @@
 <text x="525" y="1155" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">폰은 요청만, 어떤 정보도 안 보냄</text>
 <polyline points="245,780 245,860 610,860" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
 <polyline points="620,950 225,950 225,1480" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
-<text x="208" y="1115" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="end">바뀐</text>
-<text x="208" y="1155" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="end">부분만</text>
+<text x="208" y="1115" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="end">대여소</text>
+<text x="208" y="1155" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="end">레이어</text>
 <rect x="60" y="1190" width="1080" height="740" rx="22" fill="none" stroke="#B4BCC6" stroke-width="3"/>
 <g transform="translate(120,1262) scale(1)" fill="none" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-32" width="36" height="64" rx="7"/><path d="M-5 23H5"/></g>
 <text x="158" y="1276" font-size="48" fill="#F4F6F8" font-weight="800" text-anchor="start">폰</text>
@@ -70,7 +70,7 @@
 <rect x="200" y="1490" width="250" height="140" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="325" y="1540" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">지도 그래프</text>
 <text x="325" y="1580" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">도로 + 대여소</text>
-<text x="325" y="1615" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="middle">폰에 저장</text>
+<text x="325" y="1615" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="middle">합쳐서 저장</text>
 <polyline points="370,1490 370,1430" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="490" y="1490" width="290" height="140" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="635" y="1550" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">IV 중간 반납</text>

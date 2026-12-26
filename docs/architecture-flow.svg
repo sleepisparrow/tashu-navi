@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 6175" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 6280" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
 <defs><marker id="mF4F6F8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F4F6F8"/></marker><marker id="m8CC63F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8CC63F"/></marker><marker id="m77818C" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#77818C"/></marker><marker id="mFF9A5A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF9A5A"/></marker><marker id="mB4BCC6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B4BCC6"/></marker></defs>
-<rect width="1400" height="6175" fill="#15181C"/>
+<rect width="1400" height="6280" fill="#15181C"/>
 <text x="50" y="85" font-size="56" fill="#F4F6F8" font-weight="800" text-anchor="start">흐름: 누가 무엇을 주고받나</text>
 <rect x="50" y="118" width="46" height="34" rx="8" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="112" y="148" font-size="32" fill="#F4F6F8" font-weight="700" text-anchor="start">정함</text>
@@ -119,8 +119,8 @@
 <rect x="1020" y="4050" width="330" height="96" rx="22" fill="#20262C" stroke="#F4F6F8" stroke-width="4"/>
 <g transform="translate(1080,4098) scale(0.85)" fill="none" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-26" cy="14" r="17"/><circle cx="26" cy="14" r="17"/><path d="M-26 14L-10 -14H16L26 14M-10 -14L2 14H-26M2 14L16 -14L12 -26H24M-18 -22H-4"/></g>
 <text x="1217" y="4112" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="middle">타슈 API</text>
-<path d="M225 4146V5550" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
-<path d="M745 4146V5180" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
+<path d="M225 4146V5655" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
+<path d="M745 4146V5460" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
 <path d="M1185 4146V4430" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
 <text x="965" y="4218" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">대여소 목록 요청</text>
 <text x="965" y="4258" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소, 인증은?</text>
@@ -132,35 +132,38 @@
 <text x="745" y="4507.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">레이어와 비교</text>
 <text x="745" y="4553.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">추가 · 삭제 · 좌표 변경</text>
 <rect x="560.0" y="4625" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="745" y="4682.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 레이어를 합친다</text>
-<text x="745" y="4728.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 대여소 점만 고침</text>
+<text x="745" y="4682.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">붙을 길을 계산</text>
+<text x="745" y="4728.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 대여소만</text>
 <rect x="560.0" y="4800" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="745" y="4857.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">버전 번호를 올린다</text>
+<text x="745" y="4857.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">새 레이어로 교체</text>
 <text x="745" y="4903.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 것이 있을 때만</text>
 <rect x="40.0" y="4800" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
 <text x="225" y="4878.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">앱을 켠다</text>
-<text x="485" y="4978" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">변경 목록 요청</text>
+<text x="485" y="4978" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">새 레이어가 있나?</text>
 <text x="485" y="5018" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소 형식은?</text>
 <polyline points="233,5040 737,5040" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
-<text x="485" y="5108" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">버전 번호 + 변경분</text>
+<text x="485" y="5108" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">레이어를 만든 시각</text>
 <text x="485" y="5148" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 데이터 형식은?</text>
 <polyline points="737,5170 233,5170" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="40.0" y="5210" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="225" y="5267.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">내 버전과 비교</text>
-<text x="225" y="5313.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">폰의 버전은 안 보냄</text>
-<rect x="40.0" y="5385" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="225" y="5442.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">놓친 것만 반영</text>
-<text x="225" y="5488.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">안내 중이면 끝난 뒤에</text>
-<text x="440" y="5435" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">버전 순서대로 적용, 너무 오래됐으면 완성본 전체 받기</text>
-<text x="440" y="5485" font-size="32" fill="#FF9A5A" font-weight="700" text-anchor="start">변경분은 얼마나 오래 보관할까?</text>
-<rect x="50" y="5615" width="1300" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="90" y="5677" font-size="40" fill="#8CC63F" font-weight="800" text-anchor="start">서버가 꺼졌을 때</text>
-<text x="90" y="5733" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">폰이 타슈 API를 직접 호출</text>
-<text x="545" y="5733" font-size="34" fill="#FF9A5A" font-weight="700" text-anchor="start">· API 키는 어떻게 둘까?</text>
-<rect x="50" y="5795" width="1300" height="350" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="90" y="5857" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">실패했을 때 (아직 안 정함)</text>
-<text x="90" y="5920" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 타슈 API도 응답하지 않으면?</text>
-<text x="90" y="5975" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 도착했는데 자전거가 0대면?</text>
-<text x="90" y="6030" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 경로를 벗어나면?</text>
-<text x="90" y="6085" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 무료 시간 안에 갈 수 있는 반납 대여소가 없으면?</text>
+<text x="225" y="5267.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">만든 시각 비교</text>
+<text x="225" y="5313.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">같으면 저장해 둔 것 사용</text>
+<text x="485" y="5388" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">다르면 대여소 레이어 전체</text>
+<text x="485" y="5428" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 데이터 형식은?</text>
+<polyline points="737,5450 233,5450" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<rect x="40.0" y="5490" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="225" y="5547.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">도로에 끼우고 저장</text>
+<text x="225" y="5593.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">안내 중이면 끝난 뒤에</text>
+<text x="440" y="5540" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">며칠 안 켰어도 최신 것 하나만 받음</text>
+<text x="440" y="5590" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">반영 전까지 바뀐 대여소는 이용 불가</text>
+<rect x="50" y="5720" width="1300" height="150" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="90" y="5782" font-size="40" fill="#8CC63F" font-weight="800" text-anchor="start">서버가 꺼졌을 때</text>
+<text x="90" y="5838" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">폰이 타슈 API를 직접 호출</text>
+<text x="545" y="5838" font-size="34" fill="#FF9A5A" font-weight="700" text-anchor="start">· API 키는 어떻게 둘까?</text>
+<rect x="50" y="5900" width="1300" height="350" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
+<text x="90" y="5962" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">실패했을 때 (아직 안 정함)</text>
+<text x="90" y="6025" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 타슈 API도 응답하지 않으면?</text>
+<text x="90" y="6080" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 도착했는데 자전거가 0대면?</text>
+<text x="90" y="6135" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 경로를 벗어나면?</text>
+<text x="90" y="6190" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 무료 시간 안에 갈 수 있는 반납 대여소가 없으면?</text>
 </svg>
