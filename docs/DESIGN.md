@@ -304,15 +304,15 @@ lib/
   main.dart                 # 앱 시작, 의존성 조립(어떤 구현 쓸지 여기서만 결정)
   models/                   # 공통 데이터: LatLng, Station, Leg, TripPlan
   stations/                 # II, III
-    station_source.dart     # abstract class StationSource
-    server_station_source.dart # 우리 서버에서 받는 구현
-    tashu_api_source.dart   # ❓ 보류: 서버가 꺼졌을 때 타슈 API를 직접 부르는 구현
+    station_list.dart       # 약속: abstract class StationList
+    station_list_server_api.dart # StationListServerApi: 우리 서버에서 받는 구현
+    station_list_tashu_api.dart  # ❓ 보류: StationListTashuApi, 서버가 꺼졌을 때 타슈 API를 직접 부르는 구현
   graph/                    # I, VI
     road_graph.dart         # 노드·간선 자료구조, 파일 로드
     shortest_path.dart      # 다익스트라 (나중에 A*)
   search/
-    place_search.dart       # abstract class PlaceSearch
-    kakao_place_search.dart # 카카오맵 API 구현
+    place_search.dart       # 약속: abstract class PlaceSearch
+    place_search_kakao_api.dart # PlaceSearchKakaoApi: 카카오맵 API 구현
   planner/                  # I, IV
     planner_config.dart     # N, 속도, 보도·횡단보도 속도 비율, 대여·반납 시간
     trip_planner.dart       # I: 3층 그래프 + 비교, IV: 중간 반납 판단 (순수 Dart)
@@ -323,12 +323,13 @@ lib/
 tool/
   build_graph.dart          # VI: Overpass JSON → 도로 레이어 파일 (맵을 만들 때마다 PC에서 실행)
 assets/
-  daejeon_graph.*           # 도로 레이어 (대여소 레이어는 서버에서 받음)
+  daejeon_graph.*           # 도로 레이어 (대여소 레이어를 받는 방법은 ❓, 2.2절)
 test/
   graph/shortest_path_test.dart    # 작은 손그림 그래프로 테스트
-  planner/trip_planner_test.dart   # 가짜 StationSource로 테스트
+  planner/trip_planner_test.dart   # 가짜 StationList로 테스트
 ```
 
+- **파일 이름 규칙 ✅**: `_api`로 끝나면 바깥과 통신하는 파일, 아니면 통신하지 않는 파일. 앞부분이 같으면 같은 약속(추상 클래스)의 짝. 예: `station_list.dart`(약속)와 `station_list_server_api.dart`(구현)
 - 상태관리 라이브러리는 MVP에선 안 씀 (`StatefulWidget` + `setState`). 화면이 늘면 그때 판단
 - 패키지 최소: `kakao_map_sdk`(후보, 3절), `http`, `geolocator`
 - 앱의 API 키(카카오 장소 검색, 카카오 지도)는 `--dart-define`으로 주입. API 키는 저장소에 안 올림
