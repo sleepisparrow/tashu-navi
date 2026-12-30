@@ -120,7 +120,7 @@
 <g transform="translate(1080,4098) scale(0.85)" fill="none" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-26" cy="14" r="17"/><circle cx="26" cy="14" r="17"/><path d="M-26 14L-10 -14H16L26 14M-10 -14L2 14H-26M2 14L16 -14L12 -26H24M-18 -22H-4"/></g>
 <text x="1217" y="4112" font-size="40" fill="#F4F6F8" font-weight="700" text-anchor="middle">타슈 API</text>
 <path d="M225 4146V5550" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
-<path d="M745 4146V5180" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
+<path d="M745 4146V5005" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
 <path d="M1185 4146V4430" stroke="#77818C" stroke-width="4" stroke-dasharray="4 12"/>
 <text x="965" y="4218" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">대여소 목록 요청</text>
 <text x="965" y="4258" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소, 인증은?</text>
@@ -132,27 +132,27 @@
 <text x="745" y="4507.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">레이어와 비교</text>
 <text x="745" y="4553.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">추가 · 삭제 · 좌표 변경</text>
 <rect x="560.0" y="4625" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="745" y="4682.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">붙을 길을 계산</text>
-<text x="745" y="4728.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 대여소만</text>
-<rect x="560.0" y="4800" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="745" y="4857.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">버전을 1 올린다</text>
-<text x="745" y="4903.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">변경분도 보관</text>
-<rect x="40.0" y="4800" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="225" y="4878.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">앱을 켠다</text>
-<text x="485" y="4978" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">변경 목록 요청</text>
-<text x="485" y="5018" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소 형식은?</text>
-<polyline points="233,5040 737,5040" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
-<text x="485" y="5108" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">버전 번호 + 변경분</text>
-<text x="485" y="5148" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 데이터 형식은?</text>
-<polyline points="737,5170 233,5170" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<text x="745" y="4682.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">버전을 1 올린다</text>
+<text x="745" y="4728.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">변경분도 보관</text>
+<rect x="40.0" y="4625" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="225" y="4703.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">앱을 켠다</text>
+<text x="485" y="4803" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">변경 목록 요청</text>
+<text x="485" y="4843" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 주소 형식은?</text>
+<polyline points="233,4865 737,4865" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<text x="485" y="4933" font-size="34" fill="#F4F6F8" font-weight="700" text-anchor="middle">버전 번호 + 변경분</text>
+<text x="485" y="4973" font-size="30" fill="#FF9A5A" font-weight="500" text-anchor="middle">HTTP · 데이터 형식은?</text>
+<polyline points="737,4995 233,4995" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<rect x="40.0" y="5035" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="225" y="5092.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">내 버전과 비교</text>
+<text x="225" y="5138.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">폰의 버전은 안 보냄</text>
 <rect x="40.0" y="5210" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="225" y="5267.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">내 버전과 비교</text>
-<text x="225" y="5313.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">폰의 버전은 안 보냄</text>
+<text x="225" y="5267.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">놓친 변경분만 적용</text>
+<text x="225" y="5313.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">버전 순서대로</text>
 <rect x="40.0" y="5385" width="370" height="130" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
-<text x="225" y="5442.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">놓친 변경분만 적용</text>
-<text x="225" y="5488.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">버전 순서대로</text>
-<text x="440" y="5250" font-size="32" fill="#8CC63F" font-weight="500" text-anchor="start">예: 폰 5, 서버 8 → 6, 7, 8 적용</text>
-<text x="440" y="5300" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">번호가 비면 레이어 전체를 받음</text>
+<text x="225" y="5442.0" font-size="37" fill="#F4F6F8" font-weight="700" text-anchor="middle">내 맵의 길에 붙인다</text>
+<text x="225" y="5488.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 대여소만</text>
+<text x="440" y="5075" font-size="32" fill="#8CC63F" font-weight="500" text-anchor="start">예: 폰 5, 서버 8 → 6, 7, 8 적용</text>
+<text x="440" y="5125" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">번호가 비면 레이어 전체를 받음</text>
 <text x="440" y="5425" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">맵은 옛것도 그대로 사용</text>
 <text x="440" y="5475" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">맵 업데이트는 허가받고 통째로</text>
 <rect x="50" y="5615" width="1300" height="150" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
