@@ -30,17 +30,17 @@
 <text x="735" y="622" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="start">마지막 결과</text>
 <text x="735" y="668" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="start">1분 안이면</text>
 <text x="735" y="708" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="start">다시 사용</text>
-<rect x="100" y="810" width="290" height="180" rx="22" fill="#20262C" stroke="#77818C" stroke-width="5" stroke-dasharray="14 11"/>
-<text x="245" y="870" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 도로 갱신</text>
-<text x="245" y="918" font-size="36" fill="#F4F6F8" font-weight="700" text-anchor="middle">VII 급경사 추출</text>
-<text x="245" y="966" font-size="30" fill="#B4BCC6" font-weight="700" text-anchor="middle">매일 03:00</text>
+<rect x="100" y="810" width="290" height="180" rx="22" fill="#20262C" stroke="#8CC63F" stroke-width="5"/>
+<text x="245" y="868" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 맵 갱신</text>
+<text x="245" y="918" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="middle">매달 1일·급할 때</text>
+<text x="245" y="964" font-size="25" fill="#B4BCC6" font-weight="500" text-anchor="middle">PC에서 만듦 · VII 나중에</text>
 <rect x="620" y="810" width="380" height="180" rx="22" fill="#20262C" stroke="#77818C" stroke-width="5" stroke-dasharray="14 11"/>
 <text x="810" y="872" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">IX 곧 빌 대여소 예측</text>
 <text x="810" y="940" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="middle">과거 대여이력 사용</text>
 <polyline points="330,315 330,540" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <polyline points="540,625 610,625" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <polyline points="620,675 550,675" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
-<polyline points="581,315 581,775 245,775 245,800" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
+<polyline points="581,315 581,775 245,775 245,800" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <rect x="620" y="1020" width="380" height="190" rx="22" fill="#20262C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
 <text x="810" y="1082" font-size="38" fill="#F4F6F8" font-weight="700" text-anchor="middle">VI 대여소 변경 조사</text>
 <text x="810" y="1132" font-size="32" fill="#FF9A5A" font-weight="700" text-anchor="middle">매일 03:00</text>
@@ -50,8 +50,8 @@
 <polyline points="440,1270 440,540" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
 <text x="525" y="1100" font-size="38" fill="#8CC63F" font-weight="700" text-anchor="start">대여소 목록 + 수집 시각</text>
 <text x="525" y="1155" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">폰은 요청만, 어떤 정보도 안 보냄</text>
-<polyline points="252,780 252,1480" fill="none" stroke="#77818C" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#m77818C)"/>
-<text x="268" y="1115" font-size="32" fill="#B4BCC6" font-weight="700" text-anchor="start">새 맵</text>
+<polyline points="252,780 252,1480" fill="none" stroke="#8CC63F" stroke-width="6" stroke-linejoin="round" marker-end="url(#m8CC63F)"/>
+<text x="268" y="1115" font-size="32" fill="#8CC63F" font-weight="700" text-anchor="start">새 맵</text>
 <text x="268" y="1155" font-size="28" fill="#B4BCC6" font-weight="500" text-anchor="start">(허가 후)</text>
 <polyline points="620,950 218,950 218,1480" fill="none" stroke="#FF9A5A" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 11" marker-end="url(#mFF9A5A)"/>
 <text x="200" y="1115" font-size="32" fill="#FF9A5A" font-weight="700" text-anchor="end">바뀐</text>

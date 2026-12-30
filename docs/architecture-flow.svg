@@ -156,8 +156,8 @@
 <text x="225" y="5688.0" font-size="30" fill="#B4BCC6" font-weight="500" text-anchor="middle">바뀐 대여소만</text>
 <text x="440" y="5275" font-size="32" fill="#8CC63F" font-weight="500" text-anchor="start">예: 폰 5, 서버 8 → 6, 7, 8 적용</text>
 <text x="440" y="5325" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">번호가 비면 레이어 전체를 받음</text>
-<text x="440" y="5625" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">맵은 옛것도 그대로 사용</text>
-<text x="440" y="5675" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">맵 업데이트는 허가받고 통째로</text>
+<text x="440" y="5625" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">맵은 매달 1일과 급할 때 새로 만듦</text>
+<text x="440" y="5675" font-size="32" fill="#B4BCC6" font-weight="500" text-anchor="start">폰은 허가받고 통째로, 옛 맵도 사용 가능</text>
 <rect x="50" y="5815" width="1300" height="150" rx="22" fill="#15181C" stroke="#FF9A5A" stroke-width="5" stroke-dasharray="14 11"/>
 <text x="90" y="5877" font-size="40" fill="#FF9A5A" font-weight="800" text-anchor="start">서버가 꺼졌을 때 (보류)</text>
 <text x="90" y="5933" font-size="36" fill="#F4F6F8" font-weight="500" text-anchor="start">· 폰이 타슈 API를 직접 호출할까? 그러면 API 키는?</text>
